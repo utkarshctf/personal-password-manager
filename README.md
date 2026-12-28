@@ -6,6 +6,7 @@ A beginner-friendly password manager built using Python.
 - Save website passwords
 - View saved passwords
 - Generate random passwords
+- Delete passwords
 - Store password data using file handling
 - Menu-driven interface
 
